@@ -12,13 +12,16 @@ popup — and writes it to `entry.txt` in the output directory.
 
 ## The craft
 
-The popup speaks as the updater itself: a 15-minute countdown, then it
-closes the reader's 40 unsaved tabs, the report due at 9 a.m., and the
-draft rewritten three times. The setup is pure popup — countdown,
-concrete stakes, worst possible moment — and the sting lands in the
-last clause: the update can't wait, but the deadline can. Every
-character either names something the reader would actually lose or
-times the punchline; nothing explains the joke.
+The popup speaks as the updater itself, and it keeps receipts. Every
+"Remind me tomorrow" click bought the reader one more tomorrow — 47 of
+them — and both sides always knew "tomorrow" was never a real date. So
+the updater calls the debt due: there is no 48th tomorrow, the
+countdown is 10 minutes, and what closes is concrete — the unsaved
+deck, the draft finished at 2 a.m., the tab holding the train ticket
+home. The sting lands in the last three words: tomorrow is now. Every
+character either tallies the snooze history, names something the
+reader would actually lose, or times the punchline; nothing explains
+the joke.
 
 ## Run it
 
